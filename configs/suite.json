@@ -1,0 +1,101 @@
+{
+  "root": "/mnt/padmtl",
+  "model_file": "padmtl/model.py",
+  "normalization": "configs/normalization.json",
+  "dataset": "data/processed/wh_only_v1",
+  "seed": 20260921,
+  "max_steps": 120000,
+  "min_steps": 40000,
+  "val_every": 1000,
+  "patience": 20,
+  "min_delta": 0.0001,
+  "micro": 4,
+  "effective_batch": 8,
+  "workers": 4,
+  "threads": 4,
+  "weights": [
+    0.2,
+    0.3,
+    0.5
+  ],
+  "encoder_lr": 1e-05,
+  "head_lr": 0.0001,
+  "weight_decay": 0.05,
+  "diagnostic_score": 0.3,
+  "runs": [
+    {
+      "id": "M00_full",
+      "tasks": "csd",
+      "rmi": true,
+      "detail": true,
+      "adapters": true,
+      "core": true
+    },
+    {
+      "id": "M01_no_rmi",
+      "tasks": "csd",
+      "rmi": false,
+      "detail": true,
+      "adapters": true,
+      "core": true
+    },
+    {
+      "id": "M02_no_detail",
+      "tasks": "csd",
+      "rmi": true,
+      "detail": false,
+      "adapters": true,
+      "core": true
+    },
+    {
+      "id": "M03_no_detail_no_rmi",
+      "tasks": "csd",
+      "rmi": false,
+      "detail": false,
+      "adapters": true,
+      "core": true
+    },
+    {
+      "id": "M04_no_adapter",
+      "tasks": "csd",
+      "rmi": true,
+      "detail": true,
+      "adapters": false,
+      "core": false
+    },
+    {
+      "id": "S01_cls",
+      "tasks": "c",
+      "rmi": false,
+      "detail": true,
+      "adapters": true,
+      "core": true
+    },
+    {
+      "id": "S02_seg",
+      "tasks": "s",
+      "rmi": true,
+      "detail": true,
+      "adapters": true,
+      "core": true
+    },
+    {
+      "id": "S03_det",
+      "tasks": "d",
+      "rmi": false,
+      "detail": true,
+      "adapters": true,
+      "core": true
+    },
+    {
+      "id": "X01_rgb_mean_nir",
+      "tasks": "csd",
+      "rmi": true,
+      "detail": true,
+      "adapters": true,
+      "rgb_proxy": true,
+      "core": false
+    }
+  ],
+  "pretrained": "checkpoints/mae_pretrain_vit_base.pth"
+}

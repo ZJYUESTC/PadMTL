@@ -1,0 +1,40 @@
+[
+  {
+    "source": "remote_patches/legacy_v3_models_reference.py",
+    "sha256": "b6340be4a8cf8c2923867c140b6246e684a9ec85b1cb4158ec76433dafb66c55"
+  },
+  {
+    "source": "output/独立审查_20261108/evidence/src/pad_relation_v1/train_padbinary_b0.py",
+    "sha256": "a6407b66314087b9b1ed92145af959442c88520d36669e300a99258964d3a08c"
+  },
+  {
+    "source": "output/migration_2026-11-03/ssl_encoder.py",
+    "sha256": "fee372a62ea96800d74a4f82ddaabd42ae37efae6e87b211031707fce1412e98"
+  },
+  {
+    "source": "experiments/padmtl_completion_20261124/runner.py",
+    "sha256": "5be1caaf3d9cc4051932f73fcb06745a3f8fa85bdec92432184b16040876539f"
+  },
+  {
+    "source": "experiments/padmtl_completion_20261124/metrics.py",
+    "sha256": "ad6e2c3dde40e48ac7b7f184d1132f2fc4cb15c6081f64d3935fbd1d9d32513c"
+  },
+  {
+    "source": "experiments/padmtl_completion_20261124/rmi_loss.py",
+    "sha256": "9235651cabd4a546f3daecfaf839b1cd693fc22b7c561e6cf21eee10ab7194f9"
+  },
+  {
+    "source": "experiments/padmtl_completion_20261124/suite.json",
+    "sha256": "0c42f31f39f8e3b008a600c9a2455a42d859e9278d74be11d1f516887bbc9b12"
+  },
+  {
+    "verification_date": "2026-12-06",
+    "verification": "SSH source comparison: Detail, Seg, Data and MAE encoder match the local source archive; component AST comparisons recorded separately",
+    "server_model_sha256": "d7ae0a80eee6f5054726ee1fe026ba14ffc152036ef85966c4deb7119e5a2847",
+    "component_ast_matches": {
+      "FusionPyramid": true,
+      "ResidualAdapter": true,
+      "TaskAdapters": true
+    }
+  }
+]

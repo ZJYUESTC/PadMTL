@@ -1,0 +1,37 @@
+{
+  "source": "completion_20261124/M00_full, archived test summary",
+  "metrics": {
+    "split": "test",
+    "n": 2020,
+    "positives": 261,
+    "negatives": 1759,
+    "cls_accuracy": 0.9985148514851485,
+    "cls_precision": 0.9961538461538462,
+    "cls_recall": 0.9923371647509579,
+    "cls_f1": 0.9942418426103646,
+    "cls_auc": 0.999932476437544,
+    "seg_iou_all": 0.8576352511205065,
+    "seg_iou_positive": 0.8593159878153114,
+    "seg_miou_all": 0.9278975783944607,
+    "seg_dice_all": 0.9233623776284281,
+    "seg_confusion": [
+      [
+        130690405,
+        88311
+      ],
+      [
+        152615,
+        1451389
+      ]
+    ],
+    "det_ap50": 0.8349070763112477,
+    "det_ap5095": 0.46007470775768927,
+    "gt_boxes": 177,
+    "negative_pad_pixel_rate": 2.871324149907618e-05,
+    "negative_nonempty_pad_rate": 0.0034110289937464467,
+    "duplicate_box_rate": 0.0,
+    "outside_predicted_pad_box_rate": 0.014598540145985401,
+    "diagnostic_box_count": 274,
+    "diagnostic_score": 0.3
+  }
+}
